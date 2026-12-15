@@ -18,20 +18,13 @@ One decision is waiting on you, one edit still needs a commit, and two suggested
 
 ## Install
 
-With GitHub CLI authenticated to an account with repository access, run from a directory where you want the clone.
+Paste this into Codex Desktop.
 
-```sh
-gh repo clone Kelin2025/codex-chat-status
-mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -Rn codex-chat-status/skills/codex-chat-status "${CODEX_HOME:-$HOME/.codex}/skills/"
+```text
+Install the skill from https://github.com/Kelin2025/codex-chat-status/tree/main/skills/codex-chat-status
+for my user account. Add “Use $codex-chat-status in every Codex Desktop chat”
+to my personal AGENTS.md if missing. Preserve my existing instructions,
+leave project files alone, and verify the installation.
 ```
-
-In a new Codex Desktop chat, ask:
-
-> Use $codex-chat-status to track this chat while we edit the recipe book.
-
-For routine use, add this line to your personal Codex instructions in `~/.codex/AGENTS.md` (or your custom Codex home).
-
-> Use $codex-chat-status in every Codex Desktop chat.
 
 The skill needs access to the current chat's title tool. Updates happen while the agent works. There is no background monitor or bulk rename. The skill contains only instructions and display metadata.
