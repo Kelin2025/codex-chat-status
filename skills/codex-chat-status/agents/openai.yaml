@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chat Status"
+  short_description: "Track open work in Codex Desktop chat titles"
+  default_prompt: "Use $codex-chat-status to keep this chat title in sync with all open tasks."
