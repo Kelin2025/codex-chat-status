@@ -2,9 +2,9 @@
 
 See which Codex Desktop chats need attention without opening each one.
 
-> 🔴[1] 🟠[1] 🟣[2] Recipe book
+<img src="assets/chat-status.png" width="558" alt="Codex Desktop sidebar with example chat titles showing finished, active, uncommitted and proposed work">
 
-One decision is waiting on you, one edit still needs a commit, and two suggested improvements are open. Once only the edit remains, the title becomes **🟠 Recipe book**.
+In **Recipe book**, 🟠[2] means two edits still need a commit and 🟣[2] means two suggestions await your decision.
 
 | Indicator | Meaning |
 | --- | --- |
